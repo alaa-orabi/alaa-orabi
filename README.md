@@ -7,7 +7,7 @@ I enjoy working on real-world problems using machine learning, statistical analy
 
 ---
 
-## 🛠️ Skills
+##  Skills
 
 ![Python](https://img.shields.io/badge/Python-3572A5?style=flat&logo=python&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat&logo=tensorflow&logoColor=white)
@@ -18,14 +18,14 @@ I enjoy working on real-world problems using machine learning, statistical analy
 
 ---
 
-## 📚 Currently
+##  Currently
 
-- 🔍 Open to Junior Data Science roles
-- 📖 Continuously improving my ML & AI skills
-- 🌱 Building projects to strengthen my portfolio
+-  Open to Junior Data Science roles
+-  Continuously improving my ML & AI skills
+-  Building projects to strengthen my portfolio
 
 ---
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3572A5?style=flat&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-DA5B0B?style=flat&logo=jupyter&logoColor=white)
@@ -37,7 +37,7 @@ I enjoy working on real-world problems using machine learning, statistical analy
 ---
 
 
-## 📬 Let's Connect
+##  Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/alaa-orabi-147046324)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:alaaoraby483@gmail.com)
